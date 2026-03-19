@@ -2,11 +2,6 @@
 
 Full Stack Developer | JavaScript | Scalable Systems Builder
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=your-username" />
-</p>---
-
 🧠 About Me
 
 I am a Full Stack Developer focused on building scalable, efficient, and user-centered applications.
@@ -55,7 +50,6 @@ Git • VS Code • Thunder Client • Linux / Windows
 ✔ Custom database architecture
 ✔ Optimized data handling
 
----
 
 🎯 Interactive Quiz Platform
 
@@ -65,13 +59,6 @@ Git • VS Code • Thunder Client • Linux / Windows
 ✔ API-driven system
 ✔ Interactive UI
 
----
-
-📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=your-username" />
-</p>---
 
 🧠 Mindset
 
@@ -80,19 +67,15 @@ Git • VS Code • Thunder Client • Linux / Windows
 ✔ Performance Oriented
 ✔ Continuous Learner
 
----
 
 🎯 Vision
 
 Building high-impact systems, SaaS platforms, and scalable applications that solve real-world problems.
 
----
 
 📫 Contact
 
 📧 exaucekanda6@gmail.com
 🌍 GitHub: https://github.com/Mr-Wolf-h
-
----
 
 ⭐ "I don’t just write code. I build solutions that matter."
